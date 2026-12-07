@@ -3,7 +3,7 @@
 
   inputs = {
     pkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    pkgs_stable.url = "github:NixOS/nixpkgs/nixos-26.05";
+    pkgs_stable.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs = { pkgs, pkgs_stable, ... }:
